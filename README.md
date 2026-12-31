@@ -9,4 +9,8 @@
   </picture></a>
 </p>
 
-<p align="center"><strong>Hi, I’m Yume.</strong> I focus on cybersecurity and systems programming.</p>
+<h1 align="center"><img src="assets/stars-l.svg" width="32" alt="">&nbsp; Hi, I’m Yume &nbsp;<img src="assets/stars-r.svg" width="32" alt=""></h1>
+
+<h3 align="center">Cybersecurity&nbsp;&amp; Systems&nbsp;Programming</h3>
+
+<p align="center">I enjoy reverse engineering, especially where&nbsp;Java&nbsp;meets&nbsp;native&nbsp;code.</p>
