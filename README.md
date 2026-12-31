@@ -5,16 +5,16 @@
   </picture>
 </p>
 
-**Hi, I’m Yume (渔米).** I build web apps for work, learning, and play.
+**Hi, I’m Yume.** I work in cybersecurity and systems programming.
 
 <p>
-  <a href="https://github.com/YumeGod/Aeris"><img align="left" width="46" src="assets/mail.svg" alt=""><strong>Aeris</strong></a><br>
-  Self-hosted webmail for Gmail, Outlook, and IMAP.
+  <a href="https://github.com/YumeGod/JNIC370"><img align="left" width="46" src="assets/shield.svg" alt=""><strong>JNIC370</strong></a><br>
+  Reverse engineering a Java protection tool.
 </p>
 
 <p>
-  <a href="https://github.com/YumeGod/Saylo"><img align="left" width="46" src="assets/talk.svg" alt=""><strong>Saylo</strong></a><br>
-  Set the scene in Chinese. Practice in English.
+  <a href="https://github.com/YumeGod/CodexMonitor"><img align="left" width="46" src="assets/monitor.svg" alt=""><strong>Codex Monitor</strong></a><br>
+  Track Codex usage and estimated costs locally.
 </p>
 
 <p>
