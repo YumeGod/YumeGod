@@ -1,10 +1,12 @@
 <p>
-  <picture>
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/night.webp">
+  <a href="https://github.com/YumeGod/YumeGod/blob/main/assets/yume-day.webp#gh-light-mode-only"><picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/day.webp">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/night-animated.webp">
-    <img src="assets/day-animated.webp" width="100%" alt="Yume — Cinnamoroll typing on a laptop among clouds and twinkling stars">
-  </picture>
+    <img src="assets/yume-day.webp" width="100%" loading="lazy" alt="Yume — Cinnamoroll typing on a laptop among clouds and twinkling stars">
+  </picture></a>
+  <a href="https://github.com/YumeGod/YumeGod/blob/main/assets/yume-night.webp#gh-dark-mode-only"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/night.webp">
+    <img src="assets/yume-night.webp" width="100%" loading="lazy" alt="Yume — Cinnamoroll typing on a laptop among clouds and twinkling stars">
+  </picture></a>
 </p>
 
 **Hi, I’m Yume.** I work in cybersecurity and systems programming.
