@@ -1,11 +1,23 @@
-![header-bg](https://user-images.githubusercontent.com/50290580/124369381-11ed1800-dc74-11eb-90a9-2ff2073c3b97.jpg)
-
-<p align="center">
-  <a href="https://github.com/YumeGod">
-    <img width="100%" src="https://github-widgetbox.vercel.app/api/profile?username=YumeGod&data=followers,repositories,stars,commits" />
-    <img width="49%" src="https://github-widgetbox.vercel.app/api/skills?frameworks=vue,react,electron,bootstrap,dotnet&tools=git,docker,npm,nodejs,nginx,jupyter,gradle" />
-    <img width="49%" src="https://github-widgetbox.vercel.app/api/skills?names=javascript,java,php,python,html,css,c,cpp,csharp,go,bash,json,mysql,lua" />
-  </a>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/night.webp">
+    <img src="assets/day.webp" width="100%" alt="Yume — Cinnamoroll coding on a cloud">
+  </picture>
 </p>
 
-![footer-bg](https://user-images.githubusercontent.com/50290580/124369382-144f7200-dc74-11eb-807a-f10a7a502dd9.jpg)
+**Hi, I’m Yume (渔米).** I build web apps for work, learning, and play.
+
+<p>
+  <a href="https://github.com/YumeGod/Aeris"><img align="left" width="46" src="assets/mail.svg" alt=""><strong>Aeris</strong></a><br>
+  Self-hosted webmail for Gmail, Outlook, and IMAP.
+</p>
+
+<p>
+  <a href="https://github.com/YumeGod/Saylo"><img align="left" width="46" src="assets/talk.svg" alt=""><strong>Saylo</strong></a><br>
+  Set the scene in Chinese. Practice in English.
+</p>
+
+<p>
+  <a href="https://github.com/YumeGod/MusicDuo"><img align="left" width="46" src="assets/music.svg" alt=""><strong>MusicDuo</strong></a><br>
+  Make music with a webcam and&nbsp;a&nbsp;houseplant.
+</p>
