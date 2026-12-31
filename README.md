@@ -1,7 +1,9 @@
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/night.webp">
-    <img src="assets/day.webp" width="100%" alt="Yume — Cinnamoroll coding on a cloud">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/night.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/day.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/night-animated.webp">
+    <img src="assets/day-animated.webp" width="100%" alt="Yume — Cinnamoroll typing on a laptop among clouds and twinkling stars">
   </picture>
 </p>
 
